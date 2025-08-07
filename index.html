@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventario OXXO</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="login">
+    <h1>Iniciar sesión</h1>
+    <form id="loginForm">
+      <input type="text" id="usuario" placeholder="Usuario" required />
+      <input type="password" id="contrasena" placeholder="Contraseña" required />
+      <label><input type="checkbox" id="mostrarContrasena" /> Mostrar contraseña</label>
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+
+  <div id="app" style="display: none;">
+    <header>
+      <h1>Inventario OXXO</h1>
+      <button id="cerrarSesionBtn">Cerrar sesión</button>
+    </header>
+
+    <section>
+      <form id="formulario">
+        <input type="text" name="nombre" placeholder="Nombre del producto" required />
+        <input type="number" name="cantidad" placeholder="Cantidad" required />
+        <input type="number" step="0.01" name="precio" placeholder="Precio" required />
+        <select name="empresa" required>
+          <option value="">Seleccione empresa</option>
+          <option value="Pepsi">Pepsi</option>
+          <option value="Coca-Cola">Coca-Cola</option>
+          <option value="Bimbo">Bimbo</option>
+          <option value="Nestlé">Nestlé</option>
+          <option value="Gamesa">Gamesa</option>
+        </select>
+        <button type="submit">Agregar / Actualizar</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+            <th>Empresa</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Notas</h2>
+      <textarea id="notas" placeholder="Escribe tus notas aquí..."></textarea>
+    </section>
+
+    <section>
+      <h2>Gráficas</h2>
+      <select id="tipoGrafica">
+        <option value="barra">Barras</option>
+        <option value="linea">Líneas</option>
+        <option value="pastel">Pastel</option>
+      </select>
+      <canvas id="grafica" width="400" height="200"></canvas>
+    </section>
+
+    <section>
+      <h2>Exportar</h2>
+      <button id="exportarPDF">Exportar a PDF</button>
+      <button id="exportarExcel">Exportar a Excel</button>
+    </section>
+
+    <section>
+      <h2>Cambiar credenciales</h2>
+      <form id="cambiarCredenciales">
+        <input type="text" id="nuevoUsuario" placeholder="Nuevo usuario" />
+        <input type="password" id="nuevaContrasena" placeholder="Nueva contraseña" />
+        <button type="submit">Actualizar</button>
+      </form>
+    </section>
+  </div>
+
+  <!-- Librerías -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

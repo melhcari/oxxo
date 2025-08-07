@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('oxxo.png') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+}
+
+#login, #app {
+  background-color: rgba(255, 255, 255, 0.95);
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #00000060;
+}
+
+h1, h2 {
+  color: #b80000;
+  text-align: center;
+}
+
+form, table, textarea, canvas {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+input, select, textarea, button {
+  padding: 10px;
+  margin: 5px 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #b80000;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8c0000;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: white;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
